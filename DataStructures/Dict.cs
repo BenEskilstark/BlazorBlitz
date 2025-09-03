@@ -1,4 +1,4 @@
-namespace Blokus.DataStructures;
+namespace BlazorBlitz.DataStructures;
 
 // A more convenient version of Dictionary because instead of throwing 
 // when you try to access or set missing keys, instead a given default is used.

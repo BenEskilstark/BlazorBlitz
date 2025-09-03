@@ -1,6 +1,6 @@
-namespace Blokus.ECS.Entities;
+namespace BlazorBlitz.ECS.Entities;
 
-using Blokus.DataStructures;
+using BlazorBlitz.DataStructures;
 
 using Coord = (int X, int Y);
 
@@ -24,32 +24,6 @@ public class EntityContext()
     public Entity this[int entityID]
     {
         get => this.Entities[entityID];
-    }
-
-
-    public void ForEach(Action<Entity> f)
-    {
-        foreach (var entity in Entities.Values)
-        {
-            f(entity);
-        }
-        OnAfterUpdate();
-    }
-
-    public Piece? GetPlayerPiece(int playerID)
-    {
-        return (Piece?)Entities.Values
-            .FirstOrDefault(e => e.Name == "Piece" && e.PlayerID == playerID);
-    }
-
-    public void SetPlayerPiece(int playerID, Piece piece)
-    {
-        Piece? CurPiece = (Piece?)Entities.Values
-            .FirstOrDefault(e => e.Name == "Piece" && e.PlayerID == playerID);
-        if (CurPiece != null) Remove(CurPiece);
-        piece.Position = (-5, -5);
-        Add(piece);
-        OnAfterUpdate();
     }
 
     public List<Entity> GetNeighbors(Entity entity, bool includesDiagonal = false)
@@ -95,6 +69,26 @@ public class EntityContext()
     public void Remove(Entity entity)
     {
         ToRemove.Add(entity);
+    }
+
+    // LINQ methods
+    public void ForEach(Action<Entity> f)
+    {
+        foreach (var entity in Entities.Values)
+        {
+            f(entity);
+        }
+        OnAfterUpdate();
+    }
+
+    public IEnumerable<Entity> Where(Func<Entity, bool> f)
+    {
+        return Entities.Values.Where(f);
+    }
+
+    public IEnumerable<T> OfType<T>()
+    {
+        return Entities.Values.OfType<T>();
     }
 
 }

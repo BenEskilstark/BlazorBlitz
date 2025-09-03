@@ -1,9 +1,9 @@
-namespace Blokus.Services;
+namespace BlazorBlitz.Services;
 
 using System;
-using Blokus.Models;
-using Blokus.Singletons;
-using Blokus.ECS;
+using BlazorBlitz.Models;
+using BlazorBlitz.Singletons;
+using BlazorBlitz.ECS;
 
 
 public class LobbyService : IDisposable

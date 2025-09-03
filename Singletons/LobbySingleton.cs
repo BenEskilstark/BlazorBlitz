@@ -1,8 +1,8 @@
-namespace Blokus.Singletons;
+namespace BlazorBlitz.Singletons;
 
-using Blokus.Models;
-using Blokus.DataStructures;
-using Blokus.ECS;
+using BlazorBlitz.Models;
+using BlazorBlitz.DataStructures;
+using BlazorBlitz.ECS;
 
 public class LobbySingleton()
 {

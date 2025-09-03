@@ -1,4 +1,4 @@
-namespace Blokus.DataStructures;
+namespace BlazorBlitz.DataStructures;
 
 // Convenient set for telling whether an element occurs in the set.
 // So instead of having to do `if (myHashSet.Contains(3))` you can do

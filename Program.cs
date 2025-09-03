@@ -1,7 +1,7 @@
-using Blokus.Components;
-using Blokus.Components.Pages;
-using Blokus.Services;
-using Blokus.Singletons;
+using BlazorBlitz.Components;
+using BlazorBlitz.Components.Pages;
+using BlazorBlitz.Services;
+using BlazorBlitz.Singletons;
 
 
 var builder = WebApplication.CreateBuilder(args);

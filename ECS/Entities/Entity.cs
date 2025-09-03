@@ -1,6 +1,7 @@
-namespace Blokus.ECS.Entities;
+namespace BlazorBlitz.ECS.Entities;
 
 using Coord = (int X, int Y);
+using Radians = double;
 
 public abstract class Entity()
 {
@@ -10,7 +11,8 @@ public abstract class Entity()
     public string Color { get; set; } = "orange";
     public int? PlayerID { get; set; }
 
-    public virtual List<Coord>? Cells { get; set; }
+    public Radians Direction { get; set; }
+    public double Speed { get; set; }
 
 
     public override string ToString()

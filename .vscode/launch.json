@@ -10,7 +10,7 @@
             "request": "launch",
             "preLaunchTask": "build",
             // If you have changed target frameworks, make sure to update the program path.
-            "program": "${workspaceFolder}/bin/Debug/net9.0/Blokus.dll",
+            "program": "${workspaceFolder}/bin/Debug/net9.0/BlazorBlitz.dll",
             "args": [],
             "cwd": "${workspaceFolder}",
             "stopAtEntry": false,

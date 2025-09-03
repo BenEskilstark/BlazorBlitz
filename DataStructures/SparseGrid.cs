@@ -1,4 +1,4 @@
-namespace Blokus.DataStructures;
+namespace BlazorBlitz.DataStructures;
 
 using Coord = (int X, int Y);
 

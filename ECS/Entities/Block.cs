@@ -1,4 +1,4 @@
-namespace Blokus.ECS.Entities;
+namespace BlazorBlitz.ECS.Entities;
 
 public class Block() : Entity()
 {

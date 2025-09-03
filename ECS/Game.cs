@@ -1,8 +1,8 @@
-namespace Blokus.ECS;
+namespace BlazorBlitz.ECS;
 
-using Blokus.Models;
-using Blokus.ECS.Entities;
-using Blokus.ECS.Systems;
+using BlazorBlitz.Models;
+using BlazorBlitz.ECS.Entities;
+using BlazorBlitz.ECS.Systems;
 
 using Coord = (int X, int Y);
 

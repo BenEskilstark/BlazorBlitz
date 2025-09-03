@@ -1,4 +1,4 @@
-namespace Blokus.DataStructures;
+namespace BlazorBlitz.DataStructures;
 
 using System.Text.RegularExpressions;
 

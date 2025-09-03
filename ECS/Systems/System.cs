@@ -1,9 +1,8 @@
-namespace Blokus.ECS.Systems;
+namespace BlazorBlitz.ECS.Systems;
 
-using Blokus.ECS.Entities;
+using BlazorBlitz.ECS.Entities;
 
 public abstract class System
 {
-    public abstract bool IsRelevant(Entity entity);
     public abstract void Update(EntityContext entities);
 }

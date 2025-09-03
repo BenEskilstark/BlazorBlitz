@@ -1,4 +1,4 @@
-namespace Blokus.DataStructures;
+namespace BlazorBlitz.DataStructures;
 
 // A HashSet that keeps track of the number of times a given
 // element was added to the set.

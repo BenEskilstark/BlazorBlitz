@@ -1,6 +1,6 @@
-namespace Blokus.ECS.Entities;
+namespace BlazorBlitz.ECS.Entities;
 
-using Blokus.DataStructures;
+using BlazorBlitz.DataStructures;
 
 using Coord = (int X, int Y);
 

@@ -1,20 +1,21 @@
-namespace Blokus.ECS.Systems;
+namespace BlazorBlitz.ECS.Systems;
 
-using Blokus.ECS.Entities;
+using BlazorBlitz.ECS.Entities;
+using BlazorBlitz.DataStructures;
+
+public interface IFueled
+{
+    public int Fuel { get; set; }
+    public int FuelConsumption { get; set; }
+}
 
 public class FuelSystem() : System()
 {
-    public override bool IsRelevant(Entity entity)
+    public override void Update(EntityContext entContext)
     {
-        // return entity.Fuel != null;
-        return false;
-    }
-
-    public override void Update(EntityContext entities)
-    {
-        entities.ForEach(entity =>
+        entContext.OfType<IFueled>().ForEach(entity =>
         {
-            if (!IsRelevant(entity)) return;
+            entity.Fuel -= entity.FuelConsumption;
         });
     }
 }

@@ -1,4 +1,4 @@
-namespace Blokus.Models;
+namespace BlazorBlitz.Models;
 
 public class Player(int playerID)
 {
